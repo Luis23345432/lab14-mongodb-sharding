@@ -1,0 +1,50 @@
+[
+    {
+        "news_paper": "LaNacion",
+        "section": "Espect\u00e1culos",
+        "title": "Hay paro de colectivos en el AMBA; Javier Milei ir\u00e1 a la Casa Blanca; dar\u00e1n un bono de 55.000 pesos para jubilaciones y pensiones m\u00ednimas",
+        "link": "https://www.lanacion.com.ar/sociedad/hay-paro-de-colectivos-en-el-amba-javier-milei-ira-a-la-casa-blanca-daran-un-bono-de-55000-pesos-nid28112023/",
+        "summary": "Adem\u00e1s, Hamas liber\u00f3 a cinco rehenes argentinas; Boca qued\u00f3 fuera de la Libertadores 2024. Estas son las noticias de la ma\u00f1ana del 28 de noviembre de 2023",
+        "published": "Tue, 28 Nov 2023 11:00:27 +0000",
+        "tags": [
+            {
+                "term": "Sociedad",
+                "scheme": null,
+                "label": null
+            }
+        ],
+        "credit": "Rodrigo N\u00e9spolo"
+    },
+    {
+        "news_paper": "LaNacion",
+        "section": "Espect\u00e1culos",
+        "title": "Alberto dijo tener \u201ctranquilidad espiritual\u201d y cuestion\u00f3 a Scioli por su acercamiento a Milei",
+        "link": "https://www.lanacion.com.ar/politica/alberto-fernandez-tengo-la-tranquilidad-espiritual-de-haber-puesto-todo-en-los-4-peores-anos-del-nid28112023/",
+        "summary": "El presidente reconoci\u00f3 asimismo que la coalici\u00f3n del Gobierno \u201cfuncion\u00f3 al comienzo, pero se volvi\u00f3 disfuncional\u201d; brind\u00f3 m\u00e1s detalles sobre su mano a mano con Milei",
+        "published": "Tue, 28 Nov 2023 12:54:07 +0000",
+        "tags": [
+            {
+                "term": "Pol\u00edtica",
+                "scheme": null,
+                "label": null
+            }
+        ],
+        "credit": "Captura"
+    },
+    {
+        "news_paper": "LaNacion",
+        "section": "Espect\u00e1culos",
+        "title": "Cayetana \u00c1lvarez de Toledo: \u201cSi Javier Milei fracasa no va a haber quien saque al peronismo por un siglo\u201d",
+        "link": "https://www.lanacion.com.ar/el-mundo/cayetana-alvarez-de-toledo-si-javier-milei-fracasa-no-va-a-haber-quien-saque-al-peronismo-por-un-nid28112023/",
+        "summary": "La diputada espa\u00f1ola, criada en la Argentina, remarc\u00f3 que \u201cla segunda tiene que ser la vencida\u201d; \u201cEspa\u00f1a tiene lecciones para aprender\u201d de la uni\u00f3n entre JxC y el presidente electo",
+        "published": "Wed, 29 Nov 2023 00:41:42 +0000",
+        "tags": [
+            {
+                "term": "El Mundo",
+                "scheme": null,
+                "label": null
+            }
+        ],
+        "credit": "San Roman, Ignacio (Redactor)"
+    }
+]

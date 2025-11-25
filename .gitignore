@@ -1,0 +1,33 @@
+@"
+# Datos de MongoDB (no subir las bases de datos)
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+.ipynb_checkpoints/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Temporal
+*.tmp
+*.bak
+"@ | Out-File -FilePath .gitignore -Encoding utf8
